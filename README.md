@@ -1,7 +1,10 @@
 # 👋 Hi, I’m Mohamed Ayman Mohamed
 ## Java Backend
 - I am interested in Java programming
-- I learned core Java, Datastucure, Algorithms
+- I learned core Java, OOP, Data Structures, and Algorithms
+- I have learned Spring, Spring Boot, Spring Security, Spring Data JPA, and worked as a backend developer in many projects
+- I have worked with RabbitMQ and Redis Cache within Docker.
+- I have a project with Almanara crops for exporting.
 ## Embedded System
 - 👀 I’m interested in Embedded Systems
 - 🌱 I learned c/c++ programming language /linux / Embedded c / Interfacing Pic18 
