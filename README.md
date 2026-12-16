@@ -1,23 +1,38 @@
-# 👋 Hi, I’m Mohamed Ayman Mohamed
-## Java Backend
-- I am interested in Java programming
-- I learned core Java, OOP, Data Structures, and Algorithms
-- I have learned Spring, Spring Boot, Spring Security, Spring Data JPA, and worked as a backend developer in many projects
-- I have worked with RabbitMQ and Redis Cache within Docker.
-- I have a project with Almanara crops for exporting.
-## Embedded System
-- 👀 I’m interested in Embedded Systems
-- 🌱 I learned c/c++ programming language /linux / Embedded c / Interfacing Pic18 
-## Software Testing
--   Manual(web & Mobile), API Testing
--   I learned ISTQB fv4
--   Design effictive Test cases, track and reporte bugs
- ###### About me
- - 💞️ I’m looking to collaborate on graduation project with my team
- - 📫 How to reach me mohamedaymankhater270@gmail.com | mohamedaymanmohamedatia@gmail.com
- 
+# Mohamed Ayman
 
-<!---
-MohamedAyman23/MohamedAyman23 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Java Backend Engineer** | Spring Boot | PostgreSQL | Redis | RabbitMQ | Docker
+
+I design and build backend systems in Java and Spring Boot: REST APIs, relational data models in PostgreSQL, and caching and messaging with Redis and RabbitMQ. I focus on clean architecture, maintainable code and thorough testing.
+
+[Portfolio](https://mohamedayman23.github.io) · [LinkedIn](https://www.linkedin.com/in/mohamed-ayman-5a886b214) · mohamedaymankhater270@gmail.com
+
+---
+
+## Technical Skills
+
+- **Backend:** Java, Spring Boot, Spring Security (JWT), Spring Data JPA, Hibernate, REST APIs
+- **Data:** PostgreSQL, Flyway, Redis
+- **Messaging and DevOps:** RabbitMQ, Docker, Nginx
+- **Testing:** JUnit 5, Mockito, Postman, Swagger
+- **Other:** C, Embedded C (AVR, PIC), Linux
+
+## Current Work
+
+- **Raabit Platform** (founder): a B2B platform connecting Egyptian suppliers with international importers, built as a modular monolith. *In development.*
+- **Almanara Export Platform** (partner): content and product platform for Almanara, an agricultural export business. [Live site](https://almanaraeg.com/en/home)
+- **Export Document Management System (EDMS):** export documentation workflows for Almanara, built with Spring Boot, PostgreSQL, Redis and RabbitMQ. *In development.*
+
+## Public Projects
+
+| Project | Description |
+| --- | --- |
+| [Problem_Solving](https://github.com/MohamedAyman23/Problem_Solving) | Algorithm and data-structure solutions in C and Java (LeetCode, HackerRank, Codeforces) |
+| [EmbeddedInterfacing](https://github.com/MohamedAyman23/EmbeddedInterfacing) | Layered Embedded C drivers (MCAL, ECU, drivers) for AVR microcontrollers |
+| [EmbeddedSimulationProjects](https://github.com/MohamedAyman23/EmbeddedSimulationProjects) | Proteus simulations covering LCDs, keypads, motors, EEPROM and interrupts |
+| [API_Collections_Postman](https://github.com/MohamedAyman23/API_Collections_Postman) | Postman collections for API testing |
+| [LibraryManagementSystem](https://github.com/MohamedAyman23/LibraryManagementSystem) | Console-based Java application with user and admin roles |
+
+## Background
+
+- Software testing experience: manual web and mobile testing, API testing, ISTQB Foundation Level v4
+- B.Sc. in Electrical Engineering (Computer and Control), Suez Canal University
