@@ -54,7 +54,7 @@ I design and build backend systems in Java and Spring Boot: REST APIs, relationa
 
 | Project | Description |
 | --- | --- |
-| [Problem_Solving](https://github.com/MohamedAyman23/Problem_Solving) | Algorithm and data-structure solutions in C and Java (LeetCode, HackerRank, Codeforces) |
+| [Problem_Solving](https://github.com/MohamedAyman23/Problem_Solving) | Algorithm and data-structure solutions in C and Java (Assiut training sheets and HackerRank) |
 | [EmbeddedInterfacing](https://github.com/MohamedAyman23/EmbeddedInterfacing) | Layered Embedded C drivers (MCAL and ECU layers) for the PIC18F4620 |
 | [EmbeddedSimulationProjects](https://github.com/MohamedAyman23/EmbeddedSimulationProjects) | Proteus simulations covering LCDs, keypads, motors, EEPROM and interrupts |
 | [API_Collections_Postman](https://github.com/MohamedAyman23/API_Collections_Postman) | Postman collections for API testing |
