@@ -14,7 +14,7 @@ I design and build backend systems in Java and Spring Boot: REST APIs, relationa
 - **Data:** PostgreSQL, Flyway, Redis
 - **Messaging and DevOps:** RabbitMQ, Docker, Nginx
 - **Testing:** JUnit 5, Mockito, Postman, Swagger
-- **Other:** C, Embedded C (AVR, PIC), Linux
+- **Other:** C, Embedded C (PIC18), Linux
 
 ## Current Work
 
@@ -27,7 +27,7 @@ I design and build backend systems in Java and Spring Boot: REST APIs, relationa
 | Project | Description |
 | --- | --- |
 | [Problem_Solving](https://github.com/MohamedAyman23/Problem_Solving) | Algorithm and data-structure solutions in C and Java (LeetCode, HackerRank, Codeforces) |
-| [EmbeddedInterfacing](https://github.com/MohamedAyman23/EmbeddedInterfacing) | Layered Embedded C drivers (MCAL, ECU, drivers) for AVR microcontrollers |
+| [EmbeddedInterfacing](https://github.com/MohamedAyman23/EmbeddedInterfacing) | Layered Embedded C drivers (MCAL and ECU layers) for the PIC18F4620 |
 | [EmbeddedSimulationProjects](https://github.com/MohamedAyman23/EmbeddedSimulationProjects) | Proteus simulations covering LCDs, keypads, motors, EEPROM and interrupts |
 | [API_Collections_Postman](https://github.com/MohamedAyman23/API_Collections_Postman) | Postman collections for API testing |
 | [LibraryManagementSystem](https://github.com/MohamedAyman23/LibraryManagementSystem) | Console-based Java application with user and admin roles |
